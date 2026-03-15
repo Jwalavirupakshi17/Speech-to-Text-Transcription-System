@@ -1,0 +1,37 @@
+2026-03-13 21:12:03,001 - INFO - Starting audio processing: audio.mp3
+2026-03-13 21:12:03,001 - INFO - Audio loaded: duration=120.5s, channels=1, sample_rate=16000
+2026-03-13 21:12:03,002 - INFO - Memory usage before diarization: 48.15 MB
+2026-03-13 21:12:03,002 - INFO - Speaker diarization started
+2026-03-13 21:12:03,302 - INFO - Diarization completed: 5 segments found, execution_time=0.30s
+2026-03-13 21:12:03,303 - INFO - Memory usage after diarization: 48.15 MB
+2026-03-13 21:12:03,303 - INFO - Segment cleaning pipeline started
+2026-03-13 21:12:03,304 - INFO - Building clean segments: input=5
+2026-03-13 21:12:03,305 - WARNING - Extremely short segment detected: seg004 (duration=0.050s)
+2026-03-13 21:12:03,305 - WARNING - Empty segment detected: seg005 at 10.5s
+2026-03-13 21:12:03,305 - INFO - Building clean segments: input=5, after_filtering=3
+2026-03-13 21:12:03,305 - INFO - Processing steps applied: Filtered segments < 0.1s
+2026-03-13 21:12:03,305 - DEBUG - Merging segment seg002 into current segment for SPEAKER_00
+2026-03-13 21:12:03,305 - INFO - Merging segments: before=3, after=2
+2026-03-13 21:12:03,306 - DEBUG - Execution time of merge_same_speaker: 0.0002s
+2026-03-13 21:12:03,306 - WARNING - Overlapping segments detected between speaker SPEAKER_00 and SPEAKER_01 at 8.0s
+2026-03-13 21:12:03,306 - DEBUG - Split completed for overlap, adjusted 'seg001' end time.
+2026-03-13 21:12:03,306 - INFO - Splitting overlaps: overlaps_detected=1, segments_split=1, before=2, after=2
+2026-03-13 21:12:03,306 - DEBUG - Execution time of split_overlaps: 0.0004s
+2026-03-13 21:12:03,306 - DEBUG - Execution time of build_clean_segments: 0.0025s
+2026-03-13 21:12:03,306 - INFO - Starting transcription of 2 segments
+2026-03-13 21:12:03,306 - INFO - Entering segment_to_float32()
+2026-03-13 21:12:03,307 - INFO - Input dtype=int16 shape=(32000,)
+2026-03-13 21:12:03,309 - INFO - Output dtype=float32 shape=(32000,)
+2026-03-13 21:12:03,309 - INFO - Execution time=0.002s
+2026-03-13 21:12:03,310 - DEBUG - Execution time of segment_to_float32: 0.0032s
+2026-03-13 21:12:03,360 - INFO - Segment [0.00s -- 8.00s] SPEAKER_00: transcribed=True, duration=0.05s
+2026-03-13 21:12:03,361 - DEBUG - Execution time of transcribe_segment: 0.0508s
+2026-03-13 21:12:03,361 - INFO - Entering segment_to_float32()
+2026-03-13 21:12:03,361 - INFO - Input dtype=int16 shape=(32000,)
+2026-03-13 21:12:03,363 - INFO - Output dtype=float32 shape=(32000,)
+2026-03-13 21:12:03,364 - INFO - Execution time=0.002s
+2026-03-13 21:12:03,364 - DEBUG - Execution time of segment_to_float32: 0.0032s
+2026-03-13 21:12:03,415 - INFO - Segment [8.00s -- 10.00s] SPEAKER_01: transcribed=True, duration=0.05s
+2026-03-13 21:12:03,415 - DEBUG - Execution time of transcribe_segment: 0.0507s
+2026-03-13 21:12:03,415 - INFO - Transcription completed: 2 segments processed, total_time=0.11s
+2026-03-13 21:12:03,417 - INFO - Output written to: transcript.txt

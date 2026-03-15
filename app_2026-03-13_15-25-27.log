@@ -1,0 +1,26 @@
+2026-03-13 15:25:27,186 - INFO - Starting audio processing: audio.mp3
+2026-03-13 15:25:27,186 - INFO - Audio loaded: duration=120.5s, channels=1, sample_rate=16000
+2026-03-13 15:25:27,187 - INFO - Memory usage before diarization: 20.82 MB
+2026-03-13 15:25:27,187 - INFO - Speaker diarization started
+2026-03-13 15:25:27,487 - INFO - Diarization completed: 5 segments found, execution_time=0.30s
+2026-03-13 15:25:27,488 - INFO - Memory usage after diarization: 20.82 MB
+2026-03-13 15:25:27,488 - INFO - Segment cleaning pipeline started
+2026-03-13 15:25:27,488 - INFO - Building clean segments: input=5
+2026-03-13 15:25:27,494 - WARNING - Extremely short segment detected: seg004 (duration=0.050s)
+2026-03-13 15:25:27,494 - WARNING - Empty segment detected: seg005 at 10.5s
+2026-03-13 15:25:27,495 - INFO - Building clean segments: input=5, after_filtering=3
+2026-03-13 15:25:27,495 - INFO - Processing steps applied: Filtered segments < 0.1s
+2026-03-13 15:25:27,495 - DEBUG - Merging segment seg002 into current segment for SPEAKER_00
+2026-03-13 15:25:27,495 - INFO - Merging segments: before=3, after=2
+2026-03-13 15:25:27,495 - ERROR - ERROR - Critical failure in main processing pipeline: 'str' object is not callable
+Traceback (most recent call last):
+  File "C:\Users\viswa\Desktop\GRL project\app.py", line 281, in main
+    clean_segments = build_clean_segments(mock_raw_segments)
+  File "C:\Users\viswa\Desktop\GRL project\app.py", line 61, in wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\viswa\Desktop\GRL project\app.py", line 200, in build_clean_segments
+    merged = merge_same_speaker(filtered)
+  File "C:\Users\viswa\Desktop\GRL project\app.py", line 64, in wrapper
+    logger.debug(f"Execution time of {func.__name__()}: {end_time - start_time:.4f}s")
+                                      ~~~~~~~~~~~~~^^
+TypeError: 'str' object is not callable
